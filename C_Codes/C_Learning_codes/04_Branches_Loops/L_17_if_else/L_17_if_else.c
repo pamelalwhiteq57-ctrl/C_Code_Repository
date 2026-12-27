@@ -1,5 +1,5 @@
 #include<stdio.h>
-void demo1(){
+void conditional_operator(){
         int a = 0;
     scanf("%d", &a);
     if (a % 2 == 0){
@@ -23,7 +23,7 @@ void demo2(){
         }
 }
 int main(void){
-    demo1();
+    conditional_operator();
     demo2();
     return 0;
 }
